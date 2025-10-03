@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: 200;
+            font-size: 1rem;
+            height: 100vh;
+
+        }
+
+        .main-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            gap: 8px;
+            padding: 0;
+            max-width: 900px;
+            margin: 50px auto 0 auto;
+        }
+        .box{
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+        }
+
+        .item1 {
+            border-radius: 10px;
+            background-color: rgb(230, 222, 214);
+
+        }
+
+
+        .item2 {
+            border-radius: 15px;
+            background-color: rgb(230, 221, 210);
+        }
+
+        .item-info {
+            margin-left: 10px;
+        }
+
+        .item3 {
+            border-radius: 15px;
+            background-color: rgb(230, 223, 216);
+        }
+
+        .item4 {
+            background-color: rgb(230, 222, 213);
+            border-radius: 15px;
+            border-top: 10px;
+        }
+
+        .item5 {
+            background-color: rgb(230, 221, 210);
+            border-radius: 10px;
+        }
+
+        .item6 {
+            background-color: rgb(230, 220, 208);
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-container px">
+        <div class="item1 box">
+            <img src="./category-a.png"  alt="motorcycle">
+            <div class="item-info">
+                <h3>Category A</h3>
+                <p>motorcycles</p>
+            </div>
+        </div>
+        <div class="item2 box">
+            <img src="./category-b.png"  alt="car">
+            <div class="item-info">
+                <h3>Category B</h3>
+                <p>Cars and ATVs</p>
+            </div>
+        </div>
+        <div class="item3 box">
+            <img src="./category-c.png"  alt="van">
+            <div class="item-info">
+                <h3>Category C</h3>
+                <p>Large goods vehicle</p>
+            </div>
+        </div>
+        <div class="item4 box">
+            <img src="./category-d.png"  alt="bus">
+            <div class="item-info">
+                <h3>Category D</h3>
+                <p>buses</p>
+            </div>
+        </div>
+        <div class="item5 box">
+            <img src="./category-t.png"  alt="">
+            <div class="item-info">
+                <h3>Category T</h3>
+                <p>Tractors and SMV</p>
+            </div>
+        </div>
+        <div class="item6 box">
+            <img src="./other.png"  alt="">
+            <div class="item-info">
+                <h3>Other</h3>
+                <p>Additional Categories</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
